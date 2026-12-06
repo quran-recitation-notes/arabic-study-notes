@@ -1,0 +1,6 @@
+site_name: Arabic Study Notes
+site_description: Notes on learning Arabic through roots and patterns
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
